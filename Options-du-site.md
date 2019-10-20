@@ -1,3 +1,6 @@
+Les options de site permettent de modifier le comportement par défaut de Biblys.  
+Ils peuvent être définis grâce à l'outil **Options de site** de l'administration.
+
 ### active_stock (default: null)
 Permet de définir le ou les emplacement(s) de stock actif(s). Si une valeur est entrée, seul les exemplaires dont l'emplacement est égale à cette valeur sont disponibles. Il est possible de préciser plusieurs emplacements séparés par une virgule.
 
@@ -9,6 +12,9 @@ Permet d'ajouter des entrées dans un menu personnalisé de l'interface d'admini
 
 ### articles_per_page (default: 10)
 Nombre d'articles à afficher par page.
+
+### assets_version (default: null)
+Permet d'ajouter un numéro de version aux appels de fichiers CSS et Javascripts pour éviter leur mise en cache.
 
 ### cgv_page (default: null)
 Identifiant de la page des Conditions Générales de Vente. Si cette option est précisé, une case à cocher "Je reconnais avoir pris connaissance des conditions de vente" est affichée avec un lien pointant vers cette page, et devra être obligatoirement cochée pour pouvoir enregistrer une commande.
