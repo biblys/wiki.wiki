@@ -6,13 +6,13 @@ Bienvenue sur le wiki Biblys
 
 ### Modèles
 
+Hormis le modèle principal, les modèles listés ci-dessous utilise [le langage Twig](http://twig.sensiolabs.org/doc/templates.html).
+
 * [[Modèle principal]]
 * [[Page d'accueil]]
 * [[Page d'accueil (derniers billets)]]
 * [[Fiche article]]
 * [[Liste d'articles]]
-
-Voir aussi la [documentation Twig](http://twig.sensiolabs.org/doc/templates.html).
 
 ### Entités
 
