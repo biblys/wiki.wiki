@@ -19,7 +19,8 @@ Elles peuvent être définis grâce à l'outil **Options de site** de l'administ
 | invoice_notice           | `null`            | Permet d'ajouter une notice en bas des pages de facture imprimable (par exemple, SIRET ou numéro de TVA). Utilisez `\n` pour ajouter des retours à la ligne. |
 | isbn_checker_start       | `null`            | Permet de définir la valeur de départ pour le générateur d'ISBN libres du catalogue éditeur. Doit être un code EAN à 13 chiffres sans tiret. |
 | minimum_virtual_stock    | `3`               | Nombre de livres en stock en dessous duquel une ligne apparaîtra en rouge sur la page de gestion du stock virtuel. |
-| payment_iban             | `null`            | Permet de d'activer la possibilité de payer par virement en définissant l'IBAN. |
+| payment_check            | `0`               | Permet d'activer la possibilité de payer par chèque |
+| payment_iban             | `null`            | Permet d'activer la possibilité de payer par virement en définissant l'IBAN. |
 | publisher_filter         | `null`            | Permet de n'afficher sur le site que les articles associés à un ou plusieurs éditeurs en entrant leurs identifiants, séparés par des virgules. |
 | name_for_check_payment   | `site_title`      | Nom à afficher pour l'ordre des chèques sur la page de paiement. Si le paramètre n'est pas spécifié, le nom du site sera utilisé. |
 | newsletter               | `0`               | Si la valeur est 1, l'abonnement à la newsletter est proposé au moment de l'enregistrement d'une nouvelle commande. |
