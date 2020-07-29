@@ -9,7 +9,7 @@ Elles peuvent être définis grâce à l'outil **Options de site** de l'administ
 | articles_per_page        | `10`              | Nombre d'articles à afficher par page. |
 | assets_version           | `null`            | Permet d'ajouter un numéro de version aux appels de fichiers CSS et Javascripts pour éviter leur mise en cache. |
 | cgv_page                 | `null`            | Identifiant de la page des Conditions Générales de Vente. Si cette option est précisé, une case à cocher "Je reconnais avoir pris connaissance des conditions de vente" est affichée avec un lien pointant vers cette page, et devra être obligatoirement cochée pour pouvoir enregistrer une commande. |
-| closed                   | `0`               | Si la valeur est 1, le site est en maintenance et n'est plus accessible, sauf pour les administrateurs identifiés. |
+| closed                   | `null`            | Si cette option est spécifiée, le site est en mode maintenance et accessible uniquement aux administrateurs authentifiés. La valeur de l'option est la raison du mode maintenance, affichée aux seuls administrateurs. |
 | collection_filter_hide   | `null`            | Permet masquer sur le site que les articles associés à une ou plusieurs collection en entrant leurs identifiants, séparés par des virgules. |
 | currency                 | `EUR`             | Permet de changer le sigle de la monnaie affichée sur le site. Valeurs acceptées : `EUR`, `FCFA` |
 | downloadable_publishers  | `null`            | Identifiants des éditeurs séparés par une virgule pour lesquels le téléchargement des fichiers est autorisé |
