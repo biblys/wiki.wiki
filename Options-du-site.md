@@ -25,6 +25,8 @@ Elles peuvent être définis grâce à l'outil **Options de site** de l'administ
 | publisher_filter         | `null`            | Permet de n'afficher sur le site que les articles associés à un ou plusieurs éditeurs en entrant leurs identifiants, séparés par des virgules. |
 | name_for_check_payment   | `site_title`      | Nom à afficher pour l'ordre des chèques sur la page de paiement. Si le paramètre n'est pas spécifié, le nom du site sera utilisé. |
 | newsletter               | `0`               | Si la valeur est 1, l'abonnement à la newsletter est proposé au moment de l'enregistrement d'une nouvelle commande. |
+| shipped_mail_subject     | `"expédiée"`      | Suffixe accolé au sujet du courriel d'expédition des commandes, sur le modèle "Commande n°XXX {shipped_mail_subject}" |
+| shipped_mail_message     | `"Votre commande a été expédiée."` | Message inclus dans le corps du courriel d'expédition des commandes |
 | shipping_date            | `null`            | Si précisé, ce texte apparaîtra avec pour titre "Date d'expédition" au moment de la validation de la commande. |
 | show_elibrary            | `0`               | Afficher le lien vers "ma bibliothèque" dans le menu Axys |
 | special_offer_amount     | `0`               | |
