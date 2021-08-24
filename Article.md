@@ -120,6 +120,23 @@ Retourne une unique entité [[Item]] représentant l'exemplaire en stock le moin
 {{ item.selling_price|currency(true)|raw }}
 ```
 
+### article.getContributors(): Contributor[]
+
+Retourne un tableau d'entités [[Contributor]] correspondants à tous les contributeurs d'un livre (auteur·trice·s, illustrateur·trice·s, traducteur·trice·s, etc.)
+
+```twig
+{% for contributor in article.getContributors() %}
+  <a href="{{ path('people_show', { slug: contributor.url }) }}">
+    {{ contributor.name }}
+  </a>
+  {% if not loop.last %},{% endif %}
+{% endfor %}
+```
+
+Variantes : 
+- `getAuthors()`: retourne uniquement des contributeurs dont le rôle est "auteur·rice"
+- `getOtherContributors()`: retourne uniquement des contributeurs dont le rôle n'est pas "auteur·rice"
+
 ### Disponibilité des articles
 
 Ces fonctions retournent `true` ou `false` selon la disponibilité d'un article.
