@@ -1,5 +1,11 @@
 Bienvenue sur le wiki Biblys
 
+## Administer Biblys
+
+### Bibliographie
+
+* [[Supprimer un article]]
+
 ## Personnaliser Biblys
 
 * [[Options du site]]
