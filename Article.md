@@ -27,8 +27,8 @@ L'entité **Article** représente un produit abstrait disponible sur votre site,
 | `awards`           | `Award[]`  | liste des récompenses obtenues |
 | `contents`         | `string`   | sommaire de couverture (format HTML) |
 | `summary`          | `string`   | quatrième de couverture du livre (format HTML) |
-| `catchline`        | `string`   | accroche de l'article |
-| `biography`        | `string`   | biographie de l'auteur·rice de l'article |
+| `catchline`        | `string`   | accroche de l'article (format HTML) |
+| `biography`        | `string`   | biographie de l'auteur·rice de l'article (format HTML) |
 
 ### Prix d'un article
 
