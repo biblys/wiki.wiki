@@ -1,33 +1,34 @@
 L'entité **Article** représente un produit abstrait disponible sur votre site, le plus souvent un livre (à la différence de l'entité [[Item]] qui représente un objet concret) avec les informations bibliographiques liées.
 
-## Propriétés
-| Propriété        | Type       | Description |
-|------------------|------------|-------------|
-| `id`             | `int`      | identifiant unique du livre dans la base |
-| `ean`            | `string`   | code EAN (au format EAN-13, sans tiret) |
-| `isbn`           | `string`   | code ISBN pour un livre (au format ISBN-13) |
-| `title`          | `string`   | titre de l'article |
-| `authors`        | `string`   | liste des auteurs, séparés par des virgules |
-| `collection`     | `Collection` | collection de l'article |
-| `publisher`      | `Publisher` | éditeur de l'article (défini par celui de la collection) |
-| `cycle`          | `Cycle`    | cycle de l'article |
-| `price`          | `int`      | prix de l'article en centimes (voir Prix d'un article) |
-| `subtitle`       | `string`   | sous-titre de l'article |
-| `title_original` | `string`   | titre de l'article dans la langue originale (si traduction) |
-| `title_others`   | `string`   | autres titres de l'article (utile pour faire ressortir l'article même si l'utilisateur cherche avec le titre d'une ancienne édition |
-| `copyright`      | `string`   | année du copyright |
-| `langOriginal`   | `Language` | langue d'origine |
-| `originCounty`   | `Country`  | pays d'origine |
-| `ageRange`       | `string`   | âge conseillé, sous la forme "à partir de *X* ans", "jusqu'à *X* ans" ou "de *X* à *Y* ans" |
-| `printing_process` | `string` | procédé d'impression |
-| `format`         | `string`   | format (physique) de l'article |
-| `weight`         | `string`   | poids de l'article |
-| `tags`           | `Tag[]`    | mots-clés associés à l'article |
-| `awards`         | `Award[]`  | liste des récompenses obtenues |
-| `contents`       | `string`   | sommaire de couverture (format HTML) |
-| `summary`        | `string`   | quatrième de couverture du livre (format HTML) |
-| `catchline`      | `string`   | accroche de l'article |
-| `biography`      | `string`   | biographie de l'auteur·rice de l'article |
+| Propriété          | Type       | Description |
+|--------------------|------------|-------------|
+| `id`               | `int`      | identifiant unique du livre dans la base |
+| `ean`              | `string`   | code EAN (au format EAN-13, sans tiret) |
+| `isbn`             | `string`   | code ISBN pour un livre (au format ISBN-13) |
+| `title`            | `string`   | titre de l'article |
+| `authors`          | `string`   | liste des auteurs, séparés par des virgules |
+| `collection`       | `Collection` | collection de l'article |
+| `publisher`        | `Publisher` | éditeur de l'article (défini par celui de la collection) |
+| `cycle`            | `Cycle`    | cycle de l'article |
+| `price`            | `int`      | prix de l'article en centimes (voir Prix d'un article) |
+| `subtitle`         | `string`   | sous-titre de l'article |
+| `title_original`   | `string`   | titre de l'article dans la langue originale (si traduction) |
+| `title_others`     | `string`   | autres titres de l'article (utile pour faire ressortir l'article même si l'utilisateur cherche avec le titre d'une ancienne édition |
+| `copyright`        | `string`   | année du copyright |
+| `langOriginal`     | `Language` | langue d'origine |
+| `originCountry`    | `Country`  | pays d'origine |
+| `ageRange`         | `string`   | âge conseillé, sous la forme "à partir de *X* ans", "jusqu'à *X* ans" ou "de *X* à *Y* ans" |
+| `shaping`          | `string`   | façonnage de l'article |
+| `printing_process` | `string`   | procédé d'impression de l'article |
+| `format`           | `string`   | format (physique) de l'article |
+| `weight`           | `string`   | poids de l'article |
+| `tags`             | `Tag[]`    | liste de mots-clés associés à l'article |
+| `rayons`           | `Rayon[]`  | liste de rayons associés à l'article |
+| `awards`           | `Award[]`  | liste des récompenses obtenues |
+| `contents`         | `string`   | sommaire de couverture (format HTML) |
+| `summary`          | `string`   | quatrième de couverture du livre (format HTML) |
+| `catchline`        | `string`   | accroche de l'article |
+| `biography`        | `string`   | biographie de l'auteur·rice de l'article |
 
 ### Prix d'un article
 
