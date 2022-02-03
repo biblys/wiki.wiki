@@ -4,6 +4,7 @@ Elles peuvent être définis grâce à l'outil **Options de site** de l'administ
 | Option                   | Valeur par défaut | Description |
 | ------------------------ | ----------------- | ----------- |
 | active_stock             | `null`            | Permet de définir le ou les emplacement(s) de stock actif(s). Si une valeur est entrée, seul les exemplaires dont l'emplacement est égale à cette valeur sont disponibles. Il est possible de préciser plusieurs emplacements séparés par une virgule. |
+| alerts                   | `false`           | Active l'envoi d'alertes lors de l'ajout au stock |
 | alerts_custom_message    | `null`            | Permet d'ajouter un message aux courriels envoyés pour les alertes. |
 | admin_entries            | `null`            | Permet d'ajouter des entrées dans un menu personnalisé de l'interface d'administration sous la forme [{"name": "Nom de l'entrée", "url": "/pages/page", "icon": "icon"}] |
 | articles_per_page        | `10`              | Nombre d'articles à afficher par page. |
