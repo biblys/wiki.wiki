@@ -12,6 +12,7 @@ Elles peuvent être définis grâce à l'outil **Options de site** de l'administ
 | cgv_page                 | `null`            | Identifiant de la page des Conditions Générales de Vente. Si cette option est précisé, une case à cocher "Je reconnais avoir pris connaissance des conditions de vente" est affichée avec un lien pointant vers cette page, et devra être obligatoirement cochée pour pouvoir enregistrer une commande. |
 | closed                   | `null`            | Si cette option est spécifiée, le site est en mode maintenance et accessible uniquement aux administrateurs authentifiés. La valeur de l'option est la raison du mode maintenance, affichée aux seuls administrateurs. |
 | collection_filter_hide   | `null`            | Permet masquer sur le site que les articles associés à une ou plusieurs collection en entrant leurs identifiants, séparés par des virgules. |
+| countries_blocked_for_shipping | `null`      | Permet de préciser (sous la forme d'une liste de codes ISO) les pays à bloquer pour l'expédition)
 | currency                 | `EUR`             | Permet de changer le sigle de la monnaie affichée sur le site. Valeurs acceptées : `EUR`, `FCFA` |
 | downloadable_publishers  | `null`            | Identifiants des éditeurs séparés par une virgule pour lesquels le téléchargement des fichiers est autorisé |
 | google_analytics_id      | `null`            | Permet d'insérer un code Google Analytics en spécifiant l'ID de propriété. |
