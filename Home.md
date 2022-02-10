@@ -8,7 +8,7 @@ Bienvenue sur le wiki Biblys
 
 ## Configurer Biblys
 
-- [[Gandi : accorder un accès technique à un domain]]
+- [[Gandi : accorder un accès technique à un domaine]]
 
 ## Personnaliser Biblys
 
