@@ -6,6 +6,10 @@ Bienvenue sur le wiki Biblys
 
 * [[Supprimer un article]]
 
+## Configurer Biblys
+
+- [[Gandi : accorder un accès technique à un domain]]
+
 ## Personnaliser Biblys
 
 * [[Options du site]]
