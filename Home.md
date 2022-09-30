@@ -5,7 +5,7 @@ Bienvenue sur le wiki Biblys
 ### Bibliographie
 
 * [[Supprimer un article]]
-* [[Mettre à jour une grille de prix]]
+* [[Grille de prix]]
 
 ## Configurer Biblys
 
