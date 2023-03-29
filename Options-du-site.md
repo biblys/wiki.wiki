@@ -11,6 +11,7 @@ Elles peuvent être définis grâce à l'outil **Options de site** de l'administ
 | assets_version           | `null`            | Permet d'ajouter un numéro de version aux appels de fichiers CSS et Javascripts pour éviter leur mise en cache. |
 | cgv_page                 | `null`            | Identifiant de la page des Conditions Générales de Vente. Si cette option est précisé, une case à cocher "Je reconnais avoir pris connaissance des conditions de vente" est affichée avec un lien pointant vers cette page, et devra être obligatoirement cochée pour pouvoir enregistrer une commande. |
 | collection_filter_hide   | `null`            | Permet masquer sur le site que les articles associés à une ou plusieurs collection en entrant leurs identifiants, séparés par des virgules. |
+| commerce                 | `commerce`        | Active le fonctionnalité de vente par correspondance et l'affichage du lien "mes commandes" dans le menu utilisateur. |
 | countries_blocked_for_shipping | `null`      | Permet de préciser (sous la forme d'une liste de codes ISO séparés par des virgules) les pays à bloquer pour l'expédition). Exemple : `FR,US,DE`.
 | currency                 | `EUR`             | Permet de changer le sigle de la monnaie affichée sur le site. Valeurs acceptées : `EUR`, `FCFA` |
 | downloadable_publishers  | `null`            | Identifiants des éditeurs séparés par une virgule pour lesquels le téléchargement des fichiers est autorisé |
