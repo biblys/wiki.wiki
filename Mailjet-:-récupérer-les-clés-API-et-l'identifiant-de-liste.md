@@ -20,3 +20,4 @@ Se rendre sur la page [Liste de contacts](https://app.mailjet.com/contacts) et r
 
 <img width="1225" alt="Capture d’écran 2023-07-12 à 08 27 58" src="https://github.com/biblys/wiki/assets/5627688/6f4aef3b-1055-4a6e-b5a7-dbd93371d3f6">
 
+Pour transmettre ces informations, mieux vaut éviter l'e-mail. Voir [[Transmettre des clés ou des identifiants de manière sécurisée]].
