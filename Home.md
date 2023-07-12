@@ -10,6 +10,8 @@ Bienvenue sur le wiki Biblys
 ## Configurer Biblys
 
 - [[Gandi : accorder un accès technique à un domaine]]
+- [[Mailjet : récupérer les clés API et l'identifiant de liste]]
+- [[Transmettre des clés ou des identifiants de manière sécurisée]]
 
 ## Personnaliser Biblys
 
