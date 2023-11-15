@@ -15,7 +15,7 @@ Bienvenue sur le wiki Biblys
 
 ## Personnaliser Biblys
 
-* [[Options du site]]
+Cette section de la documentation a été déplacée [vers le nouveau site](https://docs.biblys.fr/configurer/options-du-site/).
 
 ### Modèles
 
