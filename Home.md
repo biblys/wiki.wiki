@@ -8,13 +8,9 @@ Cette section de la documentation a été déplacée [vers le nouveau site](http
 
 ## Configurer Biblys
 
-- [[Gandi : accorder un accès technique à un domaine]]
-- [[Mailjet : récupérer les clés API et l'identifiant de liste]]
-- [[Transmettre des clés ou des identifiants de manière sécurisée]]
+Cette section de la documentation a été déplacée [vers le nouveau site](https://docs.biblys.fr/).
 
 ## Personnaliser Biblys
-
-Cette section de la documentation a été déplacée [vers le nouveau site](https://docs.biblys.fr/).
 
 ### Modèles
 
