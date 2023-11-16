@@ -1,8 +1,4 @@
-Bienvenue sur le wiki Biblys
-
 ## Administer Biblys
-
-### Bibliographie
 
 Cette section de la documentation a été déplacée [vers le nouveau site](https://docs.biblys.fr/).
 
