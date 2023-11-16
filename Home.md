@@ -4,8 +4,7 @@ Bienvenue sur le wiki Biblys
 
 ### Bibliographie
 
-* [[Supprimer un article]]
-* [[Grille de prix]]
+Cette section de la documentation a été déplacée [vers le nouveau site](https://docs.biblys.fr/).
 
 ## Configurer Biblys
 
@@ -15,7 +14,7 @@ Bienvenue sur le wiki Biblys
 
 ## Personnaliser Biblys
 
-Cette section de la documentation a été déplacée [vers le nouveau site](https://docs.biblys.fr/configurer/options-du-site/).
+Cette section de la documentation a été déplacée [vers le nouveau site](https://docs.biblys.fr/).
 
 ### Modèles
 
